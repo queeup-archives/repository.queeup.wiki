@@ -1,4 +1,4 @@
-1. Download [this file](https://github.com/queeup/repository.queeup/raw/gotham/repository.queeup.zip)
+1. Download [this file](https://github.com/queeup/repository.queeup/raw/jarvis/repository.queeup.zip)
 2. System/Settings/Add-ons and chose "Install from zip file"
 3. Choose downloaded repository zip file.
 
